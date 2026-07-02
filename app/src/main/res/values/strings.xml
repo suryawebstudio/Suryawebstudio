@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">ScrollGuard</string>
+    <string name="accessibility_service_label">ScrollGuard Blocker</string>
+    <string name="accessibility_service_description">Used to detect and block short-form video consumption (Reels, Shorts, Spotlight) to help you stay focused.</string>
+</resources>
