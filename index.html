@@ -759,7 +759,33 @@ footer{background:var(--surface);border-top:1px solid var(--border);padding:40px
       </div>
     </div>
   </div>
-
+<!-- WhatsApp Automation -->
+<div class="svc-card">
+  <div class="svc-badge">WhatsApp Automation</div>
+  <div class="svc-name">Conversations That Convert</div>
+  <div class="svc-desc">
+    We build WhatsApp automation systems that capture leads, answer common questions,
+    follow up automatically, and move customers toward booking or purchase.
+  </div>
+  <ul class="svc-features">
+    <li>WhatsApp Business API setup and configuration</li>
+    <li>Automated replies for frequently asked questions</li>
+    <li>Lead capture, qualification, and routing</li>
+    <li>Appointment booking and reminder workflows</li>
+    <li>Follow-up sequences for new and inactive leads</li>
+    <li>Human handoff when a personal response is needed</li>
+  </ul>
+  <div class="svc-price-row">
+    <div>
+      <div class="svc-price">From $499 setup</div>
+      <div class="svc-price-note">Monthly maintenance and messaging costs quoted separately.</div>
+    </div>
+    <button class="amber-btn" onclick="showPage('contact')" style="font-size:12px;padding:10px 18px">
+      Get a Quote
+    </button>
+  </div>
+</div>
+  
   <!-- Process Timeline -->
   <div class="process-section">
     <div class="section-label reveal">How it works</div>
@@ -810,7 +836,18 @@ footer{background:var(--surface);border-top:1px solid var(--border);padding:40px
     </div>
   </div>
 </div>
-
+<div class="faq-item reveal">
+  <div class="faq-head" onclick="toggleFaq(this)">
+    <span>Can you automate WhatsApp for my business?</span>
+    <span class="faq-chevron">▾</span>
+  </div>
+  <div class="faq-body">
+    Yes. We can design WhatsApp workflows for lead capture, FAQs, appointment booking,
+    reminders, follow-ups, and escalation to a human team member. The final setup depends
+    on your WhatsApp Business account, approved message templates, and the tools you use.
+  </div>
+</div>
+  
 <!-- ═══════════════════════════════════════════════════
      PAGE 3 — PORTFOLIO
 ═══════════════════════════════════════════════════ -->
@@ -1028,6 +1065,7 @@ footer{background:var(--surface);border-top:1px solid var(--border);padding:40px
               <option>Web Design</option>
               <option>Lead Generation</option>
               <option>Social Media Marketing</option>
+              <option>whatsapp automation</option>
               <option>Multiple / Not sure yet</option>
             </select>
           </div>
@@ -1523,13 +1561,17 @@ window.showPage = function(id){
   "name": "SuryaWebStudio",
   "url": "https://suryawebstudio.in",
   "email": "slowsharpness@gmail.com",
-  "description": "Web design and social media marketing agency helping Indian businesses and academies grow online.",
+  "description": "Web design, social media marketing, lead generation, and WhatsApp automation services helping Indian businesses and academies grow online.",
   "founder": {
     "@type": "Person",
     "name": "Surya"
   },
   "areaServed": "India",
-  "serviceType": ["Web Development", "Social Media Marketing"]
+  "serviceType": [ "Web Development",
+  "Web Design / UI/UX",
+  "Lead Generation",
+  "Social Media Marketing",
+  "WhatsApp Automation"]
 }
 </script>
 </body>
