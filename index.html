@@ -1,0 +1,1588 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <title>SuryaWebStudio – Web Design & Social Media Marketing India</title>
+<meta name="description" content="SuryaWebStudio builds high-converting websites and runs social media marketing for businesses and academies across India. Get more enquiries and registrations.">
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=JetBrains+Mono:wght@400;500&family=Instrument+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+  <meta property="og:title" content="SuryaWebStudio – Web Design & Social Media Marketing India">
+<meta property="og:description" content="We build websites and run social media marketing for businesses and academies across India.">
+<meta property="og:image" content="https://suryawebstudio.in/og-image.jpg">
+<meta property="og:url" content="https://suryawebstudio.in">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="SuryaWebStudio – Web Design & Social Media Marketing India">
+<meta name="twitter:description" content="Websites and social media marketing for Indian businesses.">
+<meta name="twitter:image" content="https://suryawebstudio.in/og-image.jpg">
+  <link rel="canonical" href="https://suryawebstudio.in/">
+<style>
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+
+:root{
+  --bg:#faf8f0;
+  --surface:#f3edd8;
+  --card:#ffffff;
+  --card2:#faf5e8;
+  --border:#dfd0aa;
+  --text:#1c1810;
+  --muted:#9a8870;
+  --muted2:#6e6050;
+  --amber:#b8780a;
+  --amber-dim:rgba(184,120,10,0.09);
+  --amber-border:rgba(184,120,10,0.28);
+  --green:#15803d;
+  --red:#dc2626;
+  --blue:#1d4ed8;
+  --purple:#6d28d9;
+  --cyan:#0e7490;
+  --yellow:#a16207;
+  --orange:#c2410c;
+}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--text);font-family:'Instrument Sans',sans-serif;min-height:100vh;overflow-x:hidden}
+
+/* ── NAV ── */
+nav{
+  position:sticky;top:0;z-index:200;
+  background:rgba(250,248,240,0.97);
+  backdrop-filter:blur(20px);
+  border-bottom:1px solid var(--border);
+  padding:0 40px;
+  display:flex;align-items:center;justify-content:space-between;
+  height:60px;
+}
+.nav-logo{font-family:'Syne',sans-serif;font-weight:800;font-size:16px;letter-spacing:-0.5px;cursor:pointer;color:var(--amber)}
+.nav-logo span{color:var(--text)}
+.nav-links{display:flex;align-items:center;gap:4px}
+.nav-link{
+  font-family:'Syne',sans-serif;font-weight:600;font-size:12px;letter-spacing:0.04em;
+  padding:7px 14px;border-radius:6px;cursor:pointer;
+  color:var(--muted2);border:none;background:none;
+  transition:all 0.15s;white-space:nowrap;
+}
+.nav-link:hover{color:var(--text);background:rgba(0,0,0,0.05)}
+.nav-link.active{color:var(--amber);background:var(--amber-dim)}
+.nav-link.internal{
+  font-size:10px;letter-spacing:0.1em;text-transform:uppercase;
+  color:var(--muted);border:1px solid var(--border);
+  font-family:'JetBrains Mono',monospace;
+}
+.nav-link.internal.active{color:var(--amber);border-color:var(--amber-border);background:var(--amber-dim)}
+.nav-cta{
+  background:var(--amber);color:#000;font-family:'Syne',sans-serif;font-weight:800;
+  font-size:12px;padding:8px 18px;border-radius:6px;border:none;cursor:pointer;
+  transition:background 0.15s,transform 0.1s;white-space:nowrap;
+}
+.nav-cta:hover{background:#9a6608}
+.nav-cta:active{transform:scale(0.97)}
+
+/* mobile nav */
+.hamburger{display:none;flex-direction:column;gap:5px;cursor:pointer;padding:6px;border:none;background:none}
+.hamburger span{width:22px;height:2px;background:var(--text);border-radius:2px;transition:all 0.2s}
+.mobile-menu{display:none;position:fixed;top:60px;left:0;right:0;bottom:0;background:rgba(250,248,240,0.99);backdrop-filter:blur(20px);z-index:199;padding:30px 24px;flex-direction:column;gap:8px;overflow-y:auto}
+.mobile-menu.open{display:flex}
+.mobile-link{font-family:'Syne',sans-serif;font-weight:700;font-size:18px;color:var(--muted2);padding:14px 0;border-bottom:1px solid var(--border);cursor:pointer;transition:color 0.15s}
+.mobile-link:hover,.mobile-link.active{color:var(--amber)}
+
+/* ── PAGES ── */
+.page{display:none}
+.page.active{display:block}
+
+/* ── SHARED ── */
+.container{max-width:1100px;margin:0 auto;padding:0 40px}
+.section-label{font-family:'JetBrains Mono',monospace;font-size:10px;letter-spacing:0.14em;text-transform:uppercase;color:var(--muted);margin-bottom:14px}
+.big-title{font-family:'Syne',sans-serif;font-weight:800;font-size:clamp(32px,5vw,58px);line-height:1.07;letter-spacing:-1.5px;margin-bottom:20px}
+.big-title .accent{color:var(--amber)}
+.sub-text{color:var(--muted2);font-size:16px;line-height:1.75;max-width:560px}
+.card-base{background:var(--card);border:1px solid var(--border);border-radius:12px;padding:28px}
+.amber-btn{
+  display:inline-flex;align-items:center;gap:8px;
+  background:var(--amber);color:#000;font-family:'Syne',sans-serif;font-weight:800;
+  font-size:14px;padding:13px 26px;border-radius:8px;border:none;cursor:pointer;
+  transition:background 0.15s,transform 0.1s;
+}
+.amber-btn:hover{background:#9a6608}
+.amber-btn:active{transform:scale(0.97)}
+.ghost-btn{
+  display:inline-flex;align-items:center;gap:8px;
+  background:transparent;color:var(--text);font-family:'Syne',sans-serif;font-weight:700;
+  font-size:14px;padding:12px 24px;border-radius:8px;border:1px solid var(--border);cursor:pointer;
+  transition:all 0.15s;
+}
+.ghost-btn:hover{border-color:var(--muted);background:rgba(0,0,0,0.04)}
+hr.divider{border:none;border-top:1px solid var(--border);margin:60px 0}
+.mono{font-family:'JetBrains Mono',monospace}
+
+/* ── PAGE 1: HOME ── */
+#home{padding-bottom:80px}
+
+.hero{padding:100px 40px 80px;max-width:1100px;margin:0 auto;position:relative}
+.hero-eyebrow{display:inline-flex;align-items:center;gap:10px;background:var(--amber-dim);border:1px solid var(--amber-border);border-radius:100px;padding:6px 16px;margin-bottom:36px}
+.hero-eyebrow-dot{width:6px;height:6px;border-radius:50%;background:var(--amber);animation:pulse 2s ease-in-out infinite}
+@keyframes pulse{0%,100%{opacity:1}50%{opacity:0.4}}
+
+/* ── ENTRANCE ANIMATIONS ── */
+@keyframes heroFade{
+  from{opacity:0;transform:translateY(18px)}
+  to{opacity:1;transform:translateY(0)}
+}
+@keyframes slideUp{
+  from{opacity:0;transform:translateY(28px)}
+  to{opacity:1;transform:translateY(0)}
+}
+@keyframes fadeIn{
+  from{opacity:0}
+  to{opacity:1}
+}
+
+/* Hero — staggered fade */
+.hero-eyebrow{animation:heroFade 0.6s ease both;animation-delay:0.05s}
+.hero h1{animation:heroFade 0.65s ease both;animation-delay:0.15s}
+.hero-sub{animation:heroFade 0.65s ease both;animation-delay:0.28s}
+.hero-btns{animation:heroFade 0.65s ease both;animation-delay:0.4s}
+.hero-stats{animation:heroFade 0.7s ease both;animation-delay:0.55s}
+
+/* Scroll-reveal base state */
+.reveal{
+  opacity:0;
+  transform:translateY(24px);
+  transition:opacity 0.55s ease, transform 0.55s ease;
+}
+.reveal.visible{
+  opacity:1;
+  transform:translateY(0);
+}
+/* Stagger siblings */
+.reveal-stagger > *{
+  opacity:0;
+  transform:translateY(24px);
+  transition:opacity 0.5s ease, transform 0.5s ease;
+}
+.reveal-stagger.visible > *:nth-child(1){transition-delay:0s}
+.reveal-stagger.visible > *:nth-child(2){transition-delay:0.08s}
+.reveal-stagger.visible > *:nth-child(3){transition-delay:0.16s}
+.reveal-stagger.visible > *:nth-child(4){transition-delay:0.24s}
+.reveal-stagger.visible > *:nth-child(5){transition-delay:0.32s}
+.reveal-stagger.visible > *:nth-child(6){transition-delay:0.40s}
+.reveal-stagger.visible > *{opacity:1;transform:translateY(0)}
+.hero-eyebrow span{font-family:'JetBrains Mono',monospace;font-size:10px;letter-spacing:0.12em;text-transform:uppercase;color:var(--amber)}
+.hero h1{font-family:'Syne',sans-serif;font-weight:800;font-size:clamp(36px,5.5vw,68px);line-height:1.05;letter-spacing:-2px;margin-bottom:24px}
+.hero h1 em{font-style:normal;color:var(--amber)}
+.hero-sub{color:var(--muted2);font-size:17px;line-height:1.75;max-width:500px;margin-bottom:40px}
+.hero-btns{display:flex;gap:14px;flex-wrap:wrap}
+.hero-stats{display:flex;gap:0;margin-top:70px;padding-top:36px;border-top:1px solid var(--border)}
+.stat{flex:1;padding:0 36px;border-right:1px solid var(--border)}
+.stat:first-child{padding-left:0}
+.stat:last-child{border-right:none}
+.stat-num{font-family:'Syne',sans-serif;font-weight:800;font-size:28px;color:var(--amber);letter-spacing:-1px}
+.stat-label{font-size:13px;color:var(--muted);margin-top:3px}
+
+/* home services strip */
+.services-strip{padding:0 40px 0;max-width:1100px;margin:0 auto}
+.strip-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:24px}
+.strip-card{
+  background:var(--card);border:1px solid var(--border);border-radius:12px;padding:24px;
+  transition:border-color 0.2s,background 0.2s;cursor:default;
+}
+.strip-card:hover{border-color:rgba(184,120,10,0.35);background:var(--card2)}
+.strip-icon{width:40px;height:40px;border-radius:8px;display:flex;align-items:center;justify-content:center;margin-bottom:16px;font-size:18px}
+.strip-title{font-family:'Syne',sans-serif;font-weight:700;font-size:15px;margin-bottom:6px}
+.strip-desc{font-size:13px;color:var(--muted);line-height:1.6}
+.strip-card:nth-child(1) .strip-icon{background:rgba(96,165,250,0.1)}
+.strip-card:nth-child(2) .strip-icon{background:rgba(245,166,35,0.1)}
+.strip-card:nth-child(3) .strip-icon{background:rgba(74,222,128,0.1)}
+.strip-card:nth-child(4) .strip-icon{background:rgba(192,132,252,0.1)}
+
+/* why us */
+.why-section{padding:80px 40px;max-width:1100px;margin:0 auto}
+.why-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:32px}
+.why-card{background:var(--card);border:1px solid var(--border);border-radius:12px;padding:26px}
+.why-num{font-family:'Syne',sans-serif;font-weight:800;font-size:11px;letter-spacing:0.12em;color:var(--amber);margin-bottom:14px}
+.why-title{font-family:'Syne',sans-serif;font-weight:700;font-size:15px;margin-bottom:8px}
+.why-text{font-size:13px;color:var(--muted);line-height:1.65}
+
+/* home cta banner */
+.cta-banner{margin:0 40px;max-width:1020px;margin-left:auto;margin-right:auto;background:var(--card);border:1px solid var(--border);border-radius:16px;padding:50px 52px;display:flex;align-items:center;justify-content:space-between;gap:30px}
+.cta-banner h2{font-family:'Syne',sans-serif;font-weight:800;font-size:clamp(22px,3vw,32px);letter-spacing:-0.8px;max-width:460px}
+.cta-banner h2 span{color:var(--amber)}
+
+/* ── PAGE 2: SERVICES ── */
+#services{padding:70px 0 80px}
+.services-header{padding:0 40px;max-width:1100px;margin:0 auto 50px}
+.svc-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:18px;padding:0 40px;max-width:1100px;margin:0 auto}
+.svc-card{
+  background:var(--card);border:1px solid var(--border);border-radius:14px;padding:32px;
+  transition:border-color 0.2s;
+}
+.svc-card:hover{border-color:rgba(184,120,10,0.3)}
+.svc-badge{
+  font-family:'JetBrains Mono',monospace;font-size:9px;letter-spacing:0.14em;text-transform:uppercase;
+  padding:4px 10px;border-radius:4px;display:inline-block;margin-bottom:20px;
+}
+.svc-card:nth-child(1) .svc-badge{background:rgba(29,78,216,0.08);color:#1d4ed8;border:1px solid rgba(29,78,216,0.2)}
+.svc-card:nth-child(2) .svc-badge{background:rgba(184,120,10,0.09);color:var(--amber);border:1px solid var(--amber-border)}
+.svc-card:nth-child(3) .svc-badge{background:rgba(21,128,61,0.08);color:#15803d;border:1px solid rgba(21,128,61,0.2)}
+.svc-card:nth-child(4) .svc-badge{background:rgba(109,40,217,0.08);color:#6d28d9;border:1px solid rgba(109,40,217,0.2)}
+.svc-name{font-family:'Syne',sans-serif;font-weight:800;font-size:22px;letter-spacing:-0.5px;margin-bottom:12px}
+.svc-desc{font-size:14px;color:var(--muted2);line-height:1.75;margin-bottom:22px}
+.svc-features{list-style:none;margin-bottom:28px}
+.svc-features li{display:flex;align-items:flex-start;gap:10px;font-size:13px;color:var(--muted2);padding:8px 0;border-bottom:1px solid var(--border)}
+.svc-features li:last-child{border-bottom:none}
+.svc-features li::before{content:'→';color:var(--amber);font-size:12px;margin-top:1px;flex-shrink:0}
+.svc-price-row{display:flex;align-items:center;justify-content:space-between;padding-top:18px;border-top:1px solid var(--border)}
+.svc-price{font-family:'Syne',sans-serif;font-weight:800;font-size:18px;color:#15803d}
+.svc-price-note{font-size:12px;color:var(--muted)}
+
+/* process timeline */
+.process-section{padding:70px 40px 20px;max-width:1100px;margin:0 auto}
+.timeline{margin-top:32px}
+.t-step{display:flex;gap:24px;margin-bottom:8px}
+.t-left{display:flex;flex-direction:column;align-items:center}
+.t-num2{width:38px;height:38px;border-radius:50%;border:2px solid var(--border);background:var(--card);display:flex;align-items:center;justify-content:center;font-family:'Syne',sans-serif;font-weight:800;font-size:13px;color:var(--amber);flex-shrink:0}
+.t-line{width:2px;background:var(--border);flex:1;margin:6px 0}
+.t-right{padding-bottom:32px;flex:1}
+.t-title{font-family:'Syne',sans-serif;font-weight:700;font-size:15px;margin-bottom:6px;margin-top:6px}
+.t-text{font-size:13px;color:var(--muted);line-height:1.65}
+
+/* FAQ */
+.faq-section{padding:0 40px 80px;max-width:1100px;margin:0 auto}
+.faq-item{background:var(--card);border:1px solid var(--border);border-radius:10px;margin-bottom:10px;overflow:hidden}
+.faq-q{display:flex;align-items:center;justify-content:space-between;padding:16px 20px;cursor:pointer;user-select:none}
+.faq-q:hover{background:rgba(0,0,0,0.03)}
+.faq-qtxt{font-family:'Syne',sans-serif;font-weight:700;font-size:14px}
+.faq-chevron{color:var(--muted);font-size:14px;transition:transform 0.2s;flex-shrink:0}
+.faq-chevron.open{transform:rotate(180deg)}
+.faq-a{padding:0 20px;max-height:0;overflow:hidden;transition:max-height 0.3s ease}
+.faq-a.open{max-height:300px;padding-bottom:18px}
+.faq-a p{font-size:14px;color:var(--muted2);line-height:1.75;border-top:1px solid var(--border);padding-top:14px}
+
+/* ── PAGE 3: PORTFOLIO ── */
+#portfolio{padding:70px 0 80px}
+.portfolio-header{padding:0 40px;max-width:1100px;margin:0 auto 50px}
+.port-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:18px;padding:0 40px;max-width:1100px;margin:0 auto}
+.port-card{background:var(--card);border:1px solid var(--border);border-radius:14px;overflow:hidden;transition:border-color 0.2s}
+.port-card:hover{border-color:rgba(184,120,10,0.35)}
+.port-img{height:220px;display:flex;align-items:center;justify-content:center;position:relative;overflow:hidden}
+.port-img-bg{width:100%;height:100%;display:flex;align-items:center;justify-content:center}
+.port-badge-live{
+  position:absolute;top:14px;right:14px;
+  font-family:'JetBrains Mono',monospace;font-size:9px;letter-spacing:0.1em;text-transform:uppercase;
+  background:rgba(21,128,61,0.12);border:1px solid rgba(21,128,61,0.3);color:#15803d;
+  padding:4px 10px;border-radius:4px;
+}
+.port-badge-concept{
+  position:absolute;top:14px;right:14px;
+  font-family:'JetBrains Mono',monospace;font-size:9px;letter-spacing:0.1em;text-transform:uppercase;
+  background:rgba(184,120,10,0.1);border:1px solid var(--amber-border);color:var(--amber);
+  padding:4px 10px;border-radius:4px;
+}
+.port-content{padding:24px}
+.port-tags{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:14px}
+.port-tag{font-family:'JetBrains Mono',monospace;font-size:10px;background:var(--surface);border:1px solid var(--border);color:var(--muted);padding:3px 8px;border-radius:4px}
+.port-title{font-family:'Syne',sans-serif;font-weight:700;font-size:18px;margin-bottom:6px}
+.port-desc{font-size:13px;color:var(--muted);line-height:1.65;margin-bottom:18px}
+.port-link{font-family:'JetBrains Mono',monospace;font-size:11px;color:var(--amber);text-decoration:none;display:inline-flex;align-items:center;gap:6px}
+.port-link:hover{text-decoration:underline}
+
+/* honest note */
+.honest-note{margin:40px 40px 0;max-width:1020px;margin-left:auto;margin-right:auto;background:rgba(184,120,10,0.07);border:1px solid var(--amber-border);border-radius:12px;padding:22px 26px;font-size:14px;color:var(--muted2);line-height:1.7}
+
+/* ── PAGE 4: ABOUT ── */
+#about{padding:70px 0 80px}
+.about-header{padding:0 40px;max-width:1100px;margin:0 auto 50px}
+.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:32px;padding:0 40px;max-width:1100px;margin:0 auto}
+.about-story{font-size:15px;color:var(--muted2);line-height:1.85}
+.about-story p{margin-bottom:22px}
+.about-story strong{color:var(--text)}
+.about-right{}
+.about-fact-card{background:var(--card);border:1px solid var(--border);border-radius:12px;padding:22px;margin-bottom:14px}
+.about-fact-label{font-family:'JetBrains Mono',monospace;font-size:10px;letter-spacing:0.12em;text-transform:uppercase;color:var(--muted);margin-bottom:8px}
+.about-fact-value{font-family:'Syne',sans-serif;font-weight:700;font-size:15px;color:var(--text)}
+.values-section{padding:60px 40px 0;max-width:1100px;margin:0 auto}
+.values-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:28px}
+.value-card{background:var(--card);border:1px solid var(--border);border-radius:12px;padding:24px}
+.value-title{font-family:'Syne',sans-serif;font-weight:700;font-size:14px;color:var(--amber);margin-bottom:8px}
+.value-text{font-size:13px;color:var(--muted);line-height:1.65}
+
+/* ── PAGE 5: CONTACT ── */
+#contact{padding:70px 0 80px}
+.contact-header{padding:0 40px;max-width:1100px;margin:0 auto 50px}
+.contact-grid{display:grid;grid-template-columns:1fr 420px;gap:40px;padding:0 40px;max-width:1100px;margin:0 auto}
+.contact-form-wrap{}
+
+.c-field{margin-bottom:18px}
+.c-field label{display:block;font-family:'JetBrains Mono',monospace;font-size:10px;letter-spacing:0.1em;text-transform:uppercase;color:var(--muted);margin-bottom:8px}
+.c-field input,.c-field select,.c-field textarea{
+  width:100%;background:var(--card);border:1px solid var(--border);border-radius:8px;
+  padding:12px 15px;color:var(--text);font-family:'Instrument Sans',sans-serif;
+  font-size:14px;outline:none;transition:border-color 0.2s;-webkit-appearance:none;appearance:none;
+}
+.c-field input::placeholder,.c-field textarea::placeholder{color:var(--muted)}
+.c-field input:focus,.c-field select:focus,.c-field textarea:focus{border-color:var(--amber)}
+.c-field textarea{resize:vertical;min-height:110px}
+.c-row{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.c-submit{
+  width:100%;background:var(--amber);color:#000;font-family:'Syne',sans-serif;font-weight:800;
+  font-size:15px;padding:14px;border:none;border-radius:8px;cursor:pointer;
+  transition:background 0.15s,transform 0.1s;margin-top:4px;
+}
+.c-submit:hover{background:#9a6608}
+.c-submit:active{transform:scale(0.98)}
+.c-submit:disabled{opacity:0.6;cursor:not-allowed}
+.c-ok{margin-top:14px;background:rgba(21,128,61,0.07);border:1px solid rgba(21,128,61,0.22);color:#15803d;padding:13px 16px;border-radius:8px;font-size:14px;display:none}
+.c-err{margin-top:14px;background:rgba(220,38,38,0.07);border:1px solid rgba(220,38,38,0.22);color:#dc2626;padding:13px 16px;border-radius:8px;font-size:14px;display:none}
+
+.contact-info{}
+.contact-info-card{background:var(--card);border:1px solid var(--border);border-radius:12px;padding:26px;margin-bottom:16px}
+.contact-info-label{font-family:'JetBrains Mono',monospace;font-size:9px;letter-spacing:0.14em;text-transform:uppercase;color:var(--muted);margin-bottom:10px}
+.contact-info-val{font-family:'Syne',sans-serif;font-weight:700;font-size:15px;color:var(--text);margin-bottom:3px}
+.contact-info-sub{font-size:12px;color:var(--muted)}
+.contact-method-row{display:flex;flex-direction:column;gap:10px;margin-bottom:16px}
+.contact-method{display:flex;align-items:center;gap:14px;background:var(--card);border:1px solid var(--border);border-radius:10px;padding:14px 18px;text-decoration:none;color:var(--text);transition:border-color 0.2s}
+.contact-method:hover{border-color:rgba(184,120,10,0.35)}
+.contact-method-icon{width:36px;height:36px;border-radius:8px;background:var(--amber-dim);border:1px solid var(--amber-border);display:flex;align-items:center;justify-content:center;font-size:16px;flex-shrink:0}
+.contact-method-info{}
+.contact-method-label{font-family:'JetBrains Mono',monospace;font-size:9px;letter-spacing:0.1em;text-transform:uppercase;color:var(--muted);margin-bottom:2px}
+.contact-method-val{font-size:13px;color:var(--text)}
+.response-box{background:rgba(184,120,10,0.07);border:1px solid var(--amber-border);border-radius:10px;padding:16px 18px}
+.response-box p{font-size:13px;color:var(--muted2);line-height:1.65}
+
+/* ── PAGE 6: SALES HUB ── */
+#saleshub-page{padding-bottom:0}
+
+/* Sales Hub sub-tabs */
+.hub-tabs{
+  display:flex;background:var(--surface);border-bottom:1px solid var(--border);
+  overflow-x:auto;scrollbar-width:none;padding:0 32px;
+}
+.hub-tabs::-webkit-scrollbar{display:none}
+.hub-tab{
+  font-family:'Syne',sans-serif;font-size:11px;font-weight:700;letter-spacing:0.06em;text-transform:uppercase;
+  padding:0 16px;height:44px;display:flex;align-items:center;gap:8px;cursor:pointer;white-space:nowrap;
+  color:var(--muted);border:none;border-bottom:3px solid transparent;background:none;transition:all 0.15s;flex-shrink:0;
+}
+.hub-tab:hover{color:var(--text)}
+.hub-tab-dot{width:6px;height:6px;border-radius:50%;flex-shrink:0}
+.hub-tab[data-hid="overview"]  .hub-tab-dot{background:#1d4ed8}
+.hub-tab[data-hid="pricing"]   .hub-tab-dot{background:#15803d}
+.hub-tab[data-hid="calls"]     .hub-tab-dot{background:#c2410c}
+.hub-tab[data-hid="emails"]    .hub-tab-dot{background:#6d28d9}
+.hub-tab[data-hid="dms"]       .hub-tab-dot{background:#0e7490}
+.hub-tab[data-hid="process"]   .hub-tab-dot{background:#a16207}
+.hub-tab[data-hid="rules"]     .hub-tab-dot{background:#dc2626}
+.hub-tab[data-hid="apply"]     .hub-tab-dot{background:#b8780a}
+.hub-tab[data-hid="overview"].hactive {color:#1d4ed8;border-bottom-color:#1d4ed8;background:rgba(29,78,216,0.06)}
+.hub-tab[data-hid="pricing"].hactive  {color:#15803d;border-bottom-color:#15803d;background:rgba(21,128,61,0.06)}
+.hub-tab[data-hid="calls"].hactive    {color:#c2410c;border-bottom-color:#c2410c;background:rgba(194,65,12,0.06)}
+.hub-tab[data-hid="emails"].hactive   {color:#6d28d9;border-bottom-color:#6d28d9;background:rgba(109,40,217,0.06)}
+.hub-tab[data-hid="dms"].hactive      {color:#0e7490;border-bottom-color:#0e7490;background:rgba(14,116,144,0.06)}
+.hub-tab[data-hid="process"].hactive  {color:#a16207;border-bottom-color:#a16207;background:rgba(161,98,7,0.06)}
+.hub-tab[data-hid="rules"].hactive    {color:#dc2626;border-bottom-color:#dc2626;background:rgba(220,38,38,0.06)}
+.hub-tab[data-hid="apply"].hactive    {color:#b8780a;border-bottom-color:#b8780a;background:rgba(184,120,10,0.06)}
+
+.hub-main{padding:40px;max-width:1100px;margin:0 auto}
+.hub-section{display:none}
+.hub-section.hactive{display:block}
+
+.h-title{font-family:'Syne',sans-serif;font-weight:800;font-size:26px;letter-spacing:-0.8px;margin-bottom:6px}
+.h-desc{color:var(--muted);font-size:14px;line-height:1.7;margin-bottom:30px}
+
+#h-overview .h-title span,#h-overview .h-accent{color:#1d4ed8}
+#h-pricing  .h-title span,#h-pricing  .h-accent{color:#15803d}
+#h-calls    .h-title span,#h-calls    .h-accent{color:#c2410c}
+#h-emails   .h-title span,#h-emails   .h-accent{color:#6d28d9}
+#h-dms      .h-title span,#h-dms      .h-accent{color:#0e7490}
+#h-process  .h-title span,#h-process  .h-accent{color:#a16207}
+#h-rules    .h-title span,#h-rules    .h-accent{color:#dc2626}
+#h-apply    .h-title span,#h-apply    .h-accent{color:#b8780a}
+
+/* Hub components — mirrored from original */
+.h-grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-bottom:24px}
+.h-card{background:var(--card);border:1px solid var(--border);border-radius:10px;padding:22px}
+.h-card-label{font-family:'JetBrains Mono',monospace;font-size:10px;letter-spacing:0.12em;color:var(--muted);text-transform:uppercase;margin-bottom:8px}
+.h-card-value{font-family:'Syne',sans-serif;font-weight:700;font-size:20px;margin-bottom:4px}
+.h-card-sub{font-size:13px;color:var(--muted)}
+
+#h-overview .h-card-value{color:#1d4ed8}
+#h-pricing  .h-card-value{color:#15803d}
+#h-process  .h-card-value{color:#a16207}
+
+.h-highlight{border-radius:10px;padding:18px 22px;margin-bottom:24px;font-size:14px;line-height:1.7}
+#h-overview .h-highlight{background:rgba(29,78,216,0.05);border:1px solid rgba(29,78,216,0.18);color:#1e3a8a}
+#h-pricing  .h-highlight{background:rgba(21,128,61,0.05);border:1px solid rgba(21,128,61,0.18);color:#14532d}
+#h-calls    .h-highlight{background:rgba(194,65,12,0.05);border:1px solid rgba(194,65,12,0.18);color:#7c2d12}
+#h-emails   .h-highlight{background:rgba(109,40,217,0.05);border:1px solid rgba(109,40,217,0.18);color:#3b0764}
+#h-dms      .h-highlight{background:rgba(14,116,144,0.05);border:1px solid rgba(14,116,144,0.18);color:#164e63}
+#h-process  .h-highlight{background:rgba(161,98,7,0.06);border:1px solid rgba(161,98,7,0.22);color:#713f12}
+#h-rules    .h-highlight{background:rgba(220,38,38,0.05);border:1px solid rgba(220,38,38,0.18);color:#7f1d1d}
+#h-apply    .h-highlight{background:rgba(184,120,10,0.07);border:1px solid var(--amber-border);color:#78350f}
+
+.h-table-wrap{overflow-x:auto;-webkit-overflow-scrolling:touch;margin-bottom:28px;border:1px solid var(--border);border-radius:10px}
+table{width:100%;border-collapse:collapse;min-width:540px}
+th{font-family:'JetBrains Mono',monospace;font-size:10px;letter-spacing:0.1em;text-transform:uppercase;color:var(--muted);text-align:left;padding:12px 16px;border-bottom:1px solid var(--border);background:var(--surface)}
+td{padding:14px 16px;font-size:14px;border-bottom:1px solid var(--border);vertical-align:top}
+tr:last-child td{border-bottom:none}
+tr:hover td{background:rgba(0,0,0,0.025)}
+.price{font-family:'Syne',sans-serif;font-weight:700;font-size:15px;color:#15803d}
+.commission{font-family:'JetBrains Mono',monospace;font-size:11px;color:#15803d;background:rgba(21,128,61,0.08);border:1px solid rgba(21,128,61,0.22);padding:2px 8px;border-radius:4px;display:inline-block}
+.tag{font-family:'JetBrains Mono',monospace;font-size:10px;background:var(--surface);border:1px solid var(--border);color:var(--muted);padding:2px 7px;border-radius:3px;display:inline-block;margin:2px 2px 2px 0}
+
+.h-list{list-style:none}
+.h-list li{display:flex;align-items:flex-start;gap:12px;padding:13px 0;border-bottom:1px solid var(--border);font-size:14px;line-height:1.6}
+.h-list li:last-child{border-bottom:none}
+.dot{width:7px;height:7px;border-radius:50%;flex-shrink:0;margin-top:7px}
+.dot.g{background:var(--green)}
+.dot.r{background:var(--red)}
+
+.h-acc{background:var(--card);border:1px solid var(--border);border-radius:10px;margin-bottom:14px;overflow:hidden}
+.h-acc-head{display:flex;align-items:center;justify-content:space-between;padding:14px 18px;cursor:pointer;user-select:none}
+.h-acc-head:hover{background:rgba(0,0,0,0.03)}
+.h-acc-title{font-family:'Syne',sans-serif;font-weight:700;font-size:14px;display:flex;align-items:center;gap:10px}
+.step-num{width:24px;height:24px;border-radius:50%;color:#fff;font-size:11px;font-weight:800;display:flex;align-items:center;justify-content:center;flex-shrink:0}
+#h-calls .step-num{background:#c2410c}
+#h-dms   .step-num{background:#0e7490}
+.chevron{color:var(--muted);font-size:16px;transition:transform 0.2s}
+.chevron.open{transform:rotate(180deg)}
+.h-acc-body{padding:0 18px;max-height:0;overflow:hidden;transition:max-height 0.35s ease}
+.h-acc-body.open{max-height:1200px;padding-bottom:18px}
+.speaker{font-family:'JetBrains Mono',monospace;font-size:10px;letter-spacing:0.1em;text-transform:uppercase;margin:14px 0 6px}
+#h-calls .speaker{color:#c2410c}
+#h-dms   .speaker{color:#0e7490}
+.line{background:var(--surface);border-radius:0 6px 6px 0;padding:10px 14px;font-style:italic;font-size:14px;line-height:1.7;color:var(--text);margin-bottom:8px}
+#h-calls .line{border-left:3px solid #c2410c}
+#h-dms   .line{border-left:3px solid #0e7490}
+.line.obj{font-style:normal;color:#b91c1c;border-left-color:#b91c1c!important;font-size:13px}
+.line.handle{color:var(--text);border-left-color:#15803d!important}
+.hn{font-family:'JetBrains Mono',monospace;font-size:11px;color:var(--muted2);background:var(--surface);border:1px solid var(--border);padding:8px 12px;border-radius:6px;margin-top:10px}
+
+.email-card{background:var(--card);border:1px solid var(--border);border-radius:10px;margin-bottom:16px;overflow:hidden}
+.email-meta{padding:12px 18px;border-bottom:1px solid var(--border);font-family:'JetBrains Mono',monospace;font-size:11px;color:var(--muted);display:flex;flex-wrap:wrap;gap:12px}
+.email-meta b{color:#6d28d9}
+.email-body{padding:18px;font-size:14px;line-height:1.9;color:var(--muted2);white-space:pre-wrap}
+.ph{color:#6d28d9;font-family:'JetBrains Mono',monospace;font-size:12px;background:rgba(109,40,217,0.07);border-radius:3px;padding:0 3px}
+.ph-c{color:#0e7490;font-family:'JetBrains Mono',monospace;font-size:12px;background:rgba(14,116,144,0.07);border-radius:3px;padding:0 3px}
+
+.tracker-box{background:var(--card);border:1px solid var(--border);border-radius:10px;margin-bottom:24px;overflow:hidden}
+.tracker-row{display:flex;align-items:flex-start;gap:16px;padding:16px 20px;border-bottom:1px solid var(--border);font-size:14px}
+.tracker-row:last-child{border-bottom:none}
+.t-num{font-family:'Syne',sans-serif;font-weight:800;font-size:22px;color:var(--amber);width:38px;flex-shrink:0;padding-top:1px}
+
+.h-hr{border:none;border-top:1px solid var(--border);margin:28px 0}
+.h-h3{font-family:'Syne',sans-serif;font-weight:700;font-size:15px;margin-bottom:14px}
+
+/* Hub apply form */
+.apply-wrap{max-width:540px}
+.field{margin-bottom:18px}
+.field label{display:block;font-family:'JetBrains Mono',monospace;font-size:10px;letter-spacing:0.1em;text-transform:uppercase;color:var(--muted);margin-bottom:8px}
+.field input,.field select,.field textarea{
+  width:100%;background:var(--card);border:1px solid var(--border);border-radius:8px;
+  padding:12px 14px;color:var(--text);font-family:'Instrument Sans',sans-serif;
+  font-size:14px;outline:none;transition:border-color 0.2s;-webkit-appearance:none;appearance:none;
+}
+.field input::placeholder,.field textarea::placeholder{color:var(--muted)}
+.field input:focus,.field select:focus,.field textarea:focus{border-color:var(--amber)}
+.field textarea{resize:vertical;min-height:90px}
+.submit-btn{
+  width:100%;background:var(--amber);color:#fff;font-family:'Syne',sans-serif;font-weight:800;
+  font-size:15px;padding:14px;border:none;border-radius:8px;cursor:pointer;
+  margin-top:6px;transition:background 0.15s,transform 0.1s;
+}
+.submit-btn:hover{background:#9a6608}
+.submit-btn:active{transform:scale(0.98)}
+.submit-btn:disabled{opacity:0.6;cursor:not-allowed}
+.ok-msg{margin-top:14px;background:rgba(74,222,128,0.07);border:1px solid rgba(74,222,128,0.2);color:var(--green);padding:13px 16px;border-radius:8px;font-size:14px;display:none}
+.err-msg{margin-top:14px;background:rgba(248,113,113,0.07);border:1px solid rgba(248,113,113,0.2);color:var(--red);padding:13px 16px;border-radius:8px;font-size:14px;display:none}
+
+/* ── FOOTER ── */
+footer{background:var(--surface);border-top:1px solid var(--border);padding:40px;margin-top:0}
+.footer-inner{max-width:1100px;margin:0 auto;display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:20px}
+.footer-logo{font-family:'Syne',sans-serif;font-weight:800;font-size:15px;color:var(--amber)}
+.footer-logo span{color:var(--muted2)}
+.footer-links{display:flex;gap:24px;flex-wrap:wrap}
+.footer-link{font-size:13px;color:var(--muted);cursor:pointer;transition:color 0.15s}
+.footer-link:hover{color:var(--text)}
+.footer-copy{font-family:'JetBrains Mono',monospace;font-size:11px;color:var(--muted)}
+
+/* ── RESPONSIVE ── */
+@media(max-width:900px){
+  nav{padding:0 20px}
+  .nav-links{display:none}
+  .nav-cta{display:none}
+  .hamburger{display:flex}
+  .hero{padding:60px 20px 50px}
+  .hero-stats{flex-direction:column;gap:20px}
+  .stat{border-right:none;border-bottom:1px solid var(--border);padding:0 0 20px}
+  .stat:last-child{border-bottom:none;padding-bottom:0}
+  .container,.services-strip,.why-section,.process-section,.faq-section,.portfolio-header,.services-header,.about-header,.contact-header,.values-section{padding-left:20px;padding-right:20px}
+  .strip-grid,.why-grid,.values-grid{grid-template-columns:1fr 1fr}
+  .svc-grid,.port-grid{grid-template-columns:1fr;padding:0 20px}
+  .about-grid{grid-template-columns:1fr;padding:0 20px}
+  .contact-grid{grid-template-columns:1fr;padding:0 20px}
+  .cta-banner{flex-direction:column;margin:0 20px;padding:30px 26px}
+  .honest-note{margin:30px 20px 0}
+  .h-grid3{grid-template-columns:1fr}
+  .hub-main{padding:24px 20px}
+  .hub-tabs{padding:0 12px}
+  footer{padding:30px 20px}
+}
+@media(max-width:560px){
+  .strip-grid{grid-template-columns:1fr}
+  .why-grid,.values-grid{grid-template-columns:1fr}
+  .c-row{grid-template-columns:1fr}
+}
+</style>
+</head>
+<body>
+
+<!-- ─────────── NAV ─────────── -->
+<nav>
+  <div class="nav-logo" onclick="showPage('home')">Surya<span>WebStudio</span></div>
+  <div class="nav-links">
+    <button class="nav-link active" onclick="showPage('home')">Home</button>
+    <button class="nav-link" onclick="showPage('services')">Services</button>
+    <button class="nav-link" onclick="showPage('portfolio')">Portfolio</button>
+    <button class="nav-link" onclick="showPage('about')">About</button>
+    <button class="nav-link" onclick="showPage('contact')">Contact</button>
+    <button class="nav-link internal" onclick="showPage('saleshub')">Sales Hub</button>
+  </div>
+  <button class="nav-cta" onclick="showPage('contact')">Get a Free Quote →</button>
+  <div class="hamburger" onclick="toggleMobile()" id="hamburger">
+    <span></span><span></span><span></span>
+  </div>
+</nav>
+
+  
+<div class="mobile-menu" id="mobileMenu">
+  <div class="mobile-link active" onclick="showPage('home');closeMobile()">Home</div>
+  <div class="mobile-link" onclick="showPage('services');closeMobile()">Services</div>
+  <div class="mobile-link" onclick="showPage('portfolio');closeMobile()">Portfolio</div>
+  <div class="mobile-link" onclick="showPage('about');closeMobile()">About</div>
+  <div class="mobile-link" onclick="showPage('contact');closeMobile()">Contact</div>
+  <div class="mobile-link" onclick="showPage('saleshub');closeMobile()">Sales Hub (Internal)</div>
+</div>
+
+<!-- ═══════════════════════════════════════════════════
+     PAGE 1 — HOME
+═══════════════════════════════════════════════════ -->
+<div class="page active" id="page-home">
+  <!-- Hero -->
+  <div class="hero">
+    <div class="hero-eyebrow">
+      <span class="hero-eyebrow-dot"></span>
+      <span>Available for new projects</span>
+    </div>
+    <h1>We build websites<br/>that <em>get you clients.</em></h1>
+    <p class="hero-sub">Web development, design, lead generation, social media marketing, and whatsapp automation for US, Australian, and European businesses that want real results online.</p>
+    <div class="hero-btns">
+      <button class="amber-btn" onclick="showPage('contact')">Get a Free Quote →</button>
+      <button class="ghost-btn" onclick="showPage('portfolio')">See Our Work</button>
+    </div>
+    <div class="hero-stats">
+      <div class="stat">
+        <div class="stat-num">5</div>
+        <div class="stat-label">Core services</div>
+      </div>
+      <div class="stat">
+        <div class="stat-num">3</div>
+        <div class="stat-label">Markets served — US, AU, EU</div>
+      </div>
+      <div class="stat">
+        <div class="stat-num">24h</div>
+        <div class="stat-label">Quote turnaround</div>
+      </div>
+      <div class="stat">
+        <div class="stat-num">$0</div>
+        <div class="stat-label">Discovery call. No commitment.</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Services Strip -->
+  <div class="services-strip">
+    <div class="section-label reveal">What we do</div>
+    <div class="strip-grid reveal-stagger">
+      <div class="strip-card">
+        <div class="strip-icon">🌐</div>
+        <div class="strip-title">Web Development</div>
+        <div class="strip-desc">Fast, mobile-first websites built to convert visitors into enquiries.</div>
+      </div>
+      <div class="strip-card">
+        <div class="strip-icon">🎨</div>
+        <div class="strip-title">Web Design</div>
+        <div class="strip-desc">Clean, professional UI/UX design that matches your brand and earns trust.</div>
+      </div>
+      <div class="strip-card">
+        <div class="strip-icon">📊</div>
+        <div class="strip-title">Lead Generation</div>
+        <div class="strip-desc">Targeted prospecting and outreach infrastructure to fill your pipeline.</div>
+      </div>
+      <div class="strip-card">
+        <div class="strip-icon">📱</div>
+        <div class="strip-title">Social Media Marketing</div>
+        <div class="strip-desc">Consistent content and posting so you stay visible without the hassle.</div>
+      </div>
+            <div class="strip-card">
+        <div class="strip-icon">💬</div>
+        <div class="strip-title">WhatsApp Automation</div>
+        <div class="strip-desc">Automated conversations, lead qualification, follow-ups, and booking workflows that help turn enquiries into customers.</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Why Us -->
+  <div class="why-section">
+    <div class="section-label reveal">Why SuryaWebStudio</div>
+    <div class="why-grid reveal-stagger">
+      <div class="why-card">
+        <div class="why-num">01</div>
+        <div class="why-title">We actually understand your market</div>
+        <div class="why-text">We specifically focus on US, Australian, and European businesses — not generic agency work for anyone who clicks an ad.</div>
+      </div>
+      <div class="why-card">
+        <div class="why-num">02</div>
+        <div class="why-title">You talk to one person, always</div>
+        <div class="why-text">No account managers, no ticket queues. Surya handles your project directly, start to finish.</div>
+      </div>
+      <div class="why-card">
+        <div class="why-num">03</div>
+        <div class="why-title">Transparent pricing, no surprises</div>
+        <div class="why-text">Flat-rate project pricing or monthly retainers. Quoted upfront, locked in, no scope creep invoices.</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- CTA Banner -->
+  <div class="cta-banner reveal">
+    <h2>Ready to build something<br/><span>that actually works?</span></h2>
+    <div style="flex-shrink:0">
+      <button class="amber-btn" onclick="showPage('contact')" style="font-size:15px;padding:15px 30px">Book a Free Call →</button>
+    </div>
+  </div>
+
+  <div style="height:80px"></div>
+</div>
+
+<!-- ═══════════════════════════════════════════════════
+     PAGE 2 — SERVICES
+═══════════════════════════════════════════════════ -->
+<div class="page" id="page-services">
+  <div class="services-header reveal">
+    <div class="section-label">What we offer</div>
+    <div class="big-title">Services & <span class="accent">Pricing</span></div>
+    <p class="sub-text">Every engagement starts with a free 15-minute discovery call. No obligation, no sales pitch — just figuring out if we're the right fit.</p>
+  </div>
+
+  <div class="svc-grid reveal-stagger">
+    <!-- Web Dev -->
+    <div class="svc-card">
+      <div class="svc-badge">Web Development</div>
+      <div class="svc-name">Custom Website Build</div>
+      <div class="svc-desc">A hand-coded, fast-loading website built around your business — not a template drag-and-drop. Optimised for mobile, search engines, and conversions.</div>
+      <ul class="svc-features">
+        <li>Fully custom HTML/CSS/JS or React build</li>
+        <li>Mobile-first, responsive on all devices</li>
+        <li>Contact forms, booking integrations</li>
+        <li>Google Maps, analytics setup</li>
+        <li>Hosted and deployed (Vercel or your host)</li>
+        <li>2 rounds of revisions included</li>
+      </ul>
+      <div class="svc-price-row">
+        <div>
+          <div class="svc-price">From $800 USD</div>
+          <div class="svc-price-note">One-time project fee. Quoted after discovery call.</div>
+        </div>
+        <button class="amber-btn" onclick="showPage('contact')" style="font-size:12px;padding:10px 18px">Get a Quote</button>
+      </div>
+    </div>
+
+    <!-- Web Design -->
+    <div class="svc-card">
+      <div class="svc-badge">Web Design</div>
+      <div class="svc-name">UI/UX Design</div>
+      <div class="svc-desc">Professional design work for your website, landing pages, or digital brand. Clean, modern, and built to earn trust from first impressions.</div>
+      <ul class="svc-features">
+        <li>Homepage and interior page designs</li>
+        <li>Brand-aligned colour, typography, layout</li>
+        <li>Figma mockups delivered before build</li>
+        <li>Mobile and desktop design versions</li>
+        <li>Design handoff ready for any developer</li>
+        <li>Logo and visual identity guidance</li>
+      </ul>
+      <div class="svc-price-row">
+        <div>
+          <div class="svc-price">From $500 USD</div>
+          <div class="svc-price-note">Standalone design or bundled with development.</div>
+        </div>
+        <button class="amber-btn" onclick="showPage('contact')" style="font-size:12px;padding:10px 18px">Get a Quote</button>
+      </div>
+    </div>
+
+    <!-- Lead Gen -->
+    <div class="svc-card">
+      <div class="svc-badge">Lead Generation</div>
+      <div class="svc-name">Outreach Infrastructure</div>
+      <div class="svc-desc">We build the prospecting system and fill your pipeline with qualified leads — targeted by niche, location, and business type.</div>
+      <ul class="svc-features">
+        <li>Google Maps + LinkedIn prospecting</li>
+        <li>Targeted by city, industry, and business size</li>
+        <li>Verified contact lists (email, phone, socials)</li>
+        <li>Weekly CSV lead batches delivered</li>
+        <li>Campaign setup and tracking</li>
+        <li>Monthly performance reporting</li>
+      </ul>
+      <div class="svc-price-row">
+        <div>
+          <div class="svc-price">From $300 USD/mo</div>
+          <div class="svc-price-note">Monthly retainer. Minimum 2-month engagement.</div>
+        </div>
+        <button class="amber-btn" onclick="showPage('contact')" style="font-size:12px;padding:10px 18px">Get a Quote</button>
+      </div>
+    </div>
+
+    <!-- SMM -->
+    <div class="svc-card">
+      <div class="svc-badge">Social Media Marketing</div>
+      <div class="svc-name">Content & Management</div>
+      <div class="svc-desc">We handle your social presence so you stay consistent and visible online — without you spending hours a week on it.</div>
+      <ul class="svc-features">
+        <li>Instagram, Facebook, LinkedIn management</li>
+        <li>Custom graphics and captions every week</li>
+        <li>Content calendar and scheduling</li>
+        <li>Comment and DM monitoring</li>
+        <li>Monthly analytics report</li>
+        <li>Strategy tailored to your niche</li>
+      </ul>
+      <div class="svc-price-row">
+        <div>
+          <div class="svc-price">From $400 USD/mo</div>
+          <div class="svc-price-note">Monthly retainer. Includes all platforms agreed.</div>
+        </div>
+        <button class="amber-btn" onclick="showPage('contact')" style="font-size:12px;padding:10px 18px">Get a Quote</button>
+      </div>
+    </div>
+  </div>
+<!-- WhatsApp Automation -->
+<div class="svc-card">
+  <div class="svc-badge">WhatsApp Automation</div>
+  <div class="svc-name">Conversations That Convert</div>
+  <div class="svc-desc">
+    We build WhatsApp automation systems that capture leads, answer common questions,
+    follow up automatically, and move customers toward booking or purchase.
+  </div>
+  <ul class="svc-features">
+    <li>WhatsApp Business API setup and configuration</li>
+    <li>Automated replies for frequently asked questions</li>
+    <li>Lead capture, qualification, and routing</li>
+    <li>Appointment booking and reminder workflows</li>
+    <li>Follow-up sequences for new and inactive leads</li>
+    <li>Human handoff when a personal response is needed</li>
+  </ul>
+  <div class="svc-price-row">
+    <div>
+      <div class="svc-price">From $499 setup</div>
+      <div class="svc-price-note">Monthly maintenance and messaging costs quoted separately.</div>
+    </div>
+    <button class="amber-btn" onclick="showPage('contact')" style="font-size:12px;padding:10px 18px">
+      Get a Quote
+    </button>
+  </div>
+</div>
+  
+  <!-- Process Timeline -->
+  <div class="process-section">
+    <div class="section-label reveal">How it works</div>
+    <div class="reveal" style="margin-top:10px;margin-bottom:8px;font-family:'Syne',sans-serif;font-weight:800;font-size:22px;letter-spacing:-0.5px">From first message to <span style="color:var(--amber)">live results</span></div>
+    <div class="timeline reveal-stagger" style="margin-top:30px">
+      <div class="t-step">
+        <div class="t-left"><div class="t-num2">1</div><div class="t-line"></div></div>
+        <div class="t-right"><div class="t-title">Free 15-Min Discovery Call</div><div class="t-text">We talk about your business, what you need, and whether we're the right fit. No pitch, no pressure.</div></div>
+      </div>
+      <div class="t-step">
+        <div class="t-left"><div class="t-num2">2</div><div class="t-line"></div></div>
+        <div class="t-right"><div class="t-title">Scoped Proposal + Quote</div><div class="t-text">You get a clear breakdown of exactly what's included, the timeline, and the flat-rate price. No surprises later.</div></div>
+      </div>
+      <div class="t-step">
+        <div class="t-left"><div class="t-num2">3</div><div class="t-line"></div></div>
+        <div class="t-right"><div class="t-title">We Build</div><div class="t-text">Work starts. You get progress updates and can give feedback at each milestone. No radio silence for weeks.</div></div>
+      </div>
+      <div class="t-step">
+        <div class="t-left"><div class="t-num2">4</div></div>
+        <div class="t-right"><div class="t-title">Delivered & Launched</div><div class="t-text">Final delivery, revisions signed off, and you're live. For retainers, monthly reporting keeps you in the loop.</div></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- FAQ -->
+  <div class="faq-section" style="padding-top:50px">
+    <div class="section-label reveal">Common questions</div>
+    <div class="reveal" style="margin-top:10px;margin-bottom:24px;font-family:'Syne',sans-serif;font-weight:800;font-size:22px;letter-spacing:-0.5px">Things people usually ask</div>
+    <div class="faq-item">
+      <div class="faq-q" onclick="toggleFaq(this)"><span class="faq-qtxt">How long does a website take?</span><span class="faq-chevron">▾</span></div>
+      <div class="faq-a"><p>A standard 5-page business website typically takes 1–2 weeks from approval to delivery. More complex builds with custom features take 3–4 weeks. You'll know the timeline before we start.</p></div>
+    </div>
+    <div class="faq-item">
+      <div class="faq-q" onclick="toggleFaq(this)"><span class="faq-qtxt">Do I need to provide content and images?</span><span class="faq-chevron">▾</span></div>
+      <div class="faq-a"><p>Ideally yes — you know your business better than anyone. But if you need help with copy or sourcing stock images, that can be factored into the quote.</p></div>
+    </div>
+    <div class="faq-item">
+      <div class="faq-q" onclick="toggleFaq(this)"><span class="faq-qtxt">What if I want changes after the site launches?</span><span class="faq-chevron">▾</span></div>
+      <div class="faq-a"><p>All projects include 2 rounds of revisions before launch. Post-launch changes are available at an hourly rate or on a small monthly maintenance retainer — your choice.</p></div>
+    </div>
+    <div class="faq-item">
+      <div class="faq-q" onclick="toggleFaq(this)"><span class="faq-qtxt">Where are you based? Will time zones be a problem?</span><span class="faq-chevron">▾</span></div>
+      <div class="faq-a"><p>We're based in India but work specifically with US, Australian, and European clients. Communication is async by default (email + WhatsApp) and calls are scheduled around your timezone.</p></div>
+    </div>
+    <div class="faq-item">
+      <div class="faq-q" onclick="toggleFaq(this)"><span class="faq-qtxt">Can you handle both web and social for me?</span><span class="faq-chevron">▾</span></div>
+      <div class="faq-a"><p>Yes — and bundling both usually gets you a better rate. Book a discovery call and we can figure out what combination makes sense for your business.</p></div>
+    </div>
+
+    <div class="faq-item">
+      <div class="faq-q" onclick="toggleFaq(this)">
+        <span class="faq-qtxt">Can you automate WhatsApp for my business?</span>
+        <span class="faq-chevron">▾</span>
+      </div>
+      <div class="faq-a">
+        <p>Yes. We can design WhatsApp workflows for lead capture, FAQs, appointment booking, reminders, follow-ups, and escalation to a human team member. The final setup depends on your WhatsApp Business account, approved message templates, and the tools you use.</p>
+      </div>
+    </div>
+  </div>
+</div>
+  
+<!-- ═══════════════════════════════════════════════════
+     PAGE 3 — PORTFOLIO
+═══════════════════════════════════════════════════ -->
+<div class="page" id="page-portfolio">
+  <div class="portfolio-header reveal">
+    <div class="section-label">Selected work</div>
+    <div class="big-title">What We've <span class="accent">Built</span></div>
+    <p class="sub-text">Early-stage agency — here's what exists so far. More projects in progress. No fake case studies.</p>
+  </div>
+
+  <div class="honest-note reveal">
+    ⚡ <strong>Honest note:</strong> SuryaWebStudio is actively growing. The work below represents real projects. Concept pieces are clearly labelled. As new client work ships, this page will be updated.
+  </div>
+
+  <div class="port-grid reveal-stagger" style="margin-top:28px">
+    <!-- Real project -->
+    <div class="port-card">
+      <div class="port-img" style="background:linear-gradient(135deg,#fdf8e8 0%,#f5edcc 100%)">
+        <div style="text-align:center">
+          <div style="font-family:'Syne',sans-serif;font-weight:800;font-size:28px;color:#b8780a;letter-spacing:-1px">Surya<span style="color:#1c1810">WebStudio</span></div>
+          <div style="font-family:'JetBrains Mono',monospace;font-size:11px;color:#9a8870;margin-top:8px;letter-spacing:0.1em">suryawebstudio.in</div>
+        </div>
+        <div class="port-badge-live">● Live</div>
+      </div>
+      <div class="port-content">
+        <div class="port-tags">
+          <span class="port-tag">HTML/CSS</span>
+          <span class="port-tag">JavaScript</span>
+          <span class="port-tag">Vercel</span>
+          <span class="port-tag">Formspree</span>
+        </div>
+        <div class="port-title">SuryaWebStudio Agency Site</div>
+        <div class="port-desc">The live agency website. Single-page HTML build hosted on Vercel with a custom Hostinger domain, contact form integration, responsive mobile nav, and service sections for web dev and SMM.</div>
+        <a href="https://suryawebstudio.in" target="_blank" class="port-link">Visit site →</a>
+      </div>
+    </div>
+
+    <!-- Internal tool -->
+    <div class="port-card">
+      <div class="port-img" style="background:linear-gradient(135deg,#f5f0e0 0%,#ede8d5 100%)">
+        <div style="text-align:center">
+          <div style="font-family:'JetBrains Mono',monospace;font-size:13px;color:#b8780a;letter-spacing:0.1em;text-transform:uppercase">Sales Hub</div>
+          <div style="font-family:'Syne',sans-serif;font-weight:700;font-size:18px;color:#1c1810;margin-top:6px">Internal Tool</div>
+          <div style="display:flex;gap:8px;justify-content:center;margin-top:14px">
+            <span style="width:8px;height:8px;border-radius:50%;background:#1d4ed8"></span>
+            <span style="width:8px;height:8px;border-radius:50%;background:#15803d"></span>
+            <span style="width:8px;height:8px;border-radius:50%;background:#c2410c"></span>
+            <span style="width:8px;height:8px;border-radius:50%;background:#6d28d9"></span>
+          </div>
+        </div>
+        <div class="port-badge-live">● Live</div>
+      </div>
+      <div class="port-content">
+        <div class="port-tags">
+          <span class="port-tag">HTML/CSS</span>
+          <span class="port-tag">JavaScript</span>
+          <span class="port-tag">Formspree</span>
+          <span class="port-tag">Internal Tool</span>
+        </div>
+        <div class="port-title">Sales Rep Hub — Internal Dashboard</div>
+        <div class="port-desc">An 8-tab internal operations hub for commission-only sales reps. Includes pricing tables, cold call scripts with objection handling, email templates, DM scripts, outreach process, rules, and an application form.</div>
+        <span class="port-link" onclick="showPage('saleshub')" style="cursor:pointer">View Sales Hub →</span>
+      </div>
+    </div>
+
+    <!-- Concept 1 -->
+    <div class="port-card">
+      <div class="port-img" style="background:linear-gradient(135deg,#edf4ff 0%,#dbe8f8 100%)">
+        <div style="text-align:center">
+          <div style="font-family:'Syne',sans-serif;font-weight:800;font-size:22px;color:#1d4ed8;letter-spacing:-0.5px">Local Plumber Co.</div>
+          <div style="font-family:'JetBrains Mono',monospace;font-size:10px;color:#4a6fa8;margin-top:8px;letter-spacing:0.1em">SERVICE BUSINESS CONCEPT</div>
+        </div>
+        <div class="port-badge-concept">Concept</div>
+      </div>
+      <div class="port-content">
+        <div class="port-tags">
+          <span class="port-tag">React</span>
+          <span class="port-tag">Tailwind</span>
+          <span class="port-tag">Lead Gen</span>
+        </div>
+        <div class="port-title">Local Service Business — Landing Page Concept</div>
+        <div class="port-desc">A conversion-focused landing page concept for a local trade business. Designed around fast loading, clear CTAs, trust signals, and mobile performance for the target US market.</div>
+      </div>
+    </div>
+
+    <!-- Concept 2 -->
+    <div class="port-card">
+      <div class="port-img" style="background:linear-gradient(135deg,#f3eeff 0%,#e8daf8 100%)">
+        <div style="text-align:center">
+          <div style="font-family:'Syne',sans-serif;font-weight:800;font-size:22px;color:#6d28d9;letter-spacing:-0.5px">RestaurantSMM</div>
+          <div style="font-family:'JetBrains Mono',monospace;font-size:10px;color:#6a4a9a;margin-top:8px;letter-spacing:0.1em">SOCIAL STRATEGY CONCEPT</div>
+        </div>
+        <div class="port-badge-concept">Concept</div>
+      </div>
+      <div class="port-content">
+        <div class="port-tags">
+          <span class="port-tag">Social Media</span>
+          <span class="port-tag">Content</span>
+          <span class="port-tag">Strategy</span>
+        </div>
+        <div class="port-title">Restaurant SMM Strategy — Concept</div>
+        <div class="port-desc">Social media content strategy and posting framework for a mid-size Australian restaurant. Covers Instagram, Facebook, content calendar, and engagement growth targeting local foot traffic.</div>
+      </div>
+    </div>
+  </div>
+
+  <div style="height:80px"></div>
+</div>
+
+<!-- ═══════════════════════════════════════════════════
+     PAGE 4 — ABOUT
+═══════════════════════════════════════════════════ -->
+<div class="page" id="page-about">
+  <div class="about-header reveal">
+    <div class="section-label">The studio</div>
+    <div class="big-title">About <span class="accent">SuryaWebStudio</span></div>
+  </div>
+
+  <div class="about-grid reveal-stagger">
+    <div class="about-story">
+      <p><strong>SuryaWebStudio is a one-person freelance agency</strong> focused on helping small and medium businesses in the US, Australia, and Europe get a serious digital presence — websites that work, social media that's consistent, and leads that are real.</p>
+      <p>I'm Surya — 18 years old, based in India. I started this because I noticed a gap: most local businesses abroad either have no website, a broken one from 2014, or a social media page they haven't touched in months. None of that is hard to fix. It's just not being done.</p>
+      <p>I don't have a team of 40 people or a fancy office. What I have is direct client contact (you talk to me, not an account manager), no inflated agency overhead in my pricing, and a genuine focus on a specific problem rather than taking every project that walks through the door.</p>
+      <p><strong>The work speaks for itself or it doesn't.</strong> That's why every engagement starts with a free discovery call and a transparent quote — no obligation, no pressure. If we're not the right fit, I'll tell you that too.</p>
+      <p style="margin-bottom:0">Currently accepting new projects in web development, web design, lead generation, and social media management.</p>
+    </div>
+
+    <div class="about-right">
+      <div class="about-fact-card">
+        <div class="about-fact-label">Founder</div>
+        <div class="about-fact-value">Surya Poonia</div>
+      </div>
+      <div class="about-fact-card">
+        <div class="about-fact-label">Based in</div>
+        <div class="about-fact-value">India</div>
+      </div>
+      <div class="about-fact-card">
+        <div class="about-fact-label">Target markets</div>
+        <div class="about-fact-value">USA · Australia · Europe</div>
+      </div>
+      <div class="about-fact-card">
+        <div class="about-fact-label">Services</div>
+        <div class="about-fact-value">Web Dev · Design · Lead Gen · SMM</div>
+      </div>
+      <div class="about-fact-card">
+        <div class="about-fact-label">Studio email</div>
+        <div class="about-fact-value">suryawebstudio@gmail.com</div>
+      </div>
+      <div class="about-fact-card">
+        <div class="about-fact-label">Website</div>
+        <div class="about-fact-value">suryawebstudio.in</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="values-section">
+    <div class="section-label reveal">How I work</div>
+    <div class="values-grid reveal-stagger">
+      <div class="value-card">
+        <div class="value-title">Honesty first</div>
+        <div class="value-text">If I can't do something well, I say so. No fake testimonials, no inflated case studies, no promising results I can't deliver.</div>
+      </div>
+      <div class="value-card">
+        <div class="value-title">Direct communication</div>
+        <div class="value-text">One point of contact, always. No handoffs, no "I'll check with the team." You message me, I respond.</div>
+      </div>
+      <div class="value-card">
+        <div class="value-title">Focused scope</div>
+        <div class="value-text">I work on a small number of projects at a time. This is intentional. I'd rather do four things well than twenty things poorly.</div>
+      </div>
+    </div>
+  </div>
+
+  <div style="height:80px"></div>
+</div>
+
+<!-- ═══════════════════════════════════════════════════
+     PAGE 5 — CONTACT
+═══════════════════════════════════════════════════ -->
+<div class="page" id="page-contact">
+  <div class="contact-header reveal">
+    <div class="section-label">Get in touch</div>
+    <div class="big-title">Let's Talk About<br/><span class="accent">Your Project</span></div>
+    <p class="sub-text">Fill out the form and you'll hear back within 24 hours. Or reach out directly — whichever is easier.</p>
+  </div>
+
+  <div class="contact-grid reveal-stagger">
+    <!-- Form -->
+    <div class="contact-form-wrap">
+      <form id="contactForm" action="https://formspree.io/f/xbdppdzy" method="POST">
+        <div class="c-row">
+          <div class="c-field">
+            <label>First Name</label>
+            <input type="text" name="first_name" placeholder="John" required/>
+          </div>
+          <div class="c-field">
+            <label>Last Name</label>
+            <input type="text" name="last_name" placeholder="Smith" required/>
+          </div>
+        </div>
+        <div class="c-field">
+          <label>Business Email</label>
+          <input type="email" name="email" placeholder="john@yourbusiness.com" required/>
+        </div>
+        <div class="c-row">
+          <div class="c-field">
+            <label>Country</label>
+            <input type="text" name="country" placeholder="USA / Australia / UK…" required/>
+          </div>
+          <div class="c-field">
+            <label>Service Interested In</label>
+            <select name="service" required>
+              <option value="" disabled selected>Select service</option>
+              <option>Web Development</option>
+              <option>Web Design</option>
+              <option>Lead Generation</option>
+              <option>Social Media Marketing</option>
+              <option>whatsapp automation</option>
+              <option>Multiple / Not sure yet</option>
+            </select>
+          </div>
+        </div>
+        <div class="c-field">
+          <label>Budget Range (USD)</label>
+          <select name="budget" required>
+            <option value="" disabled selected>Select range</option>
+            <option>Under $500</option>
+            <option>$500 – $1,000</option>
+            <option>$1,000 – $3,000</option>
+            <option>$3,000+</option>
+            <option>Monthly retainer — let's discuss</option>
+          </select>
+        </div>
+        <div class="c-field">
+          <label>Tell me about your project</label>
+          <textarea name="message" placeholder="What do you need, what's the timeline, any details that are useful…" required></textarea>
+        </div>
+        <button class="c-submit" type="submit">Send Message →</button>
+        <div class="c-ok" id="cOk">✅ Message sent! Surya will reply within 24 hours.</div>
+        <div class="c-err" id="cErr">❌ Something went wrong. Email directly: suryawebstudio@gmail.com</div>
+      </form>
+    </div>
+
+    <!-- Contact Info -->
+    <div class="contact-info">
+      <div class="contact-info-card">
+        <div class="contact-info-label">Response time</div>
+        <div class="contact-info-val">Within 24 hours</div>
+        <div class="contact-info-sub">Usually same day for emails sent before 5pm IST</div>
+      </div>
+
+      <div class="contact-method-row">
+        <a href="mailto:suryawebstudio@gmail.com" class="contact-method">
+          <div class="contact-method-icon">✉️</div>
+          <div class="contact-method-info">
+            <div class="contact-method-label">Studio Email</div>
+            <div class="contact-method-val">suryawebstudio@gmail.com</div>
+          </div>
+        </a>
+        <a href="https://wa.me/8875685047" target="_blank" class="contact-method">
+          <div class="contact-method-icon">💬</div>
+          <div class="contact-method-info">
+            <div class="contact-method-label">WhatsApp</div>
+            <div class="contact-method-val">+91 8875685047</div>
+          </div>
+        </a>
+        <a href="https://suryawebstudio.in" target="_blank" class="contact-method">
+          <div class="contact-method-icon">🌐</div>
+          <div class="contact-method-info">
+            <div class="contact-method-label">Website</div>
+            <div class="contact-method-val">suryawebstudio.in</div>
+          </div>
+        </a>
+      </div>
+
+      <div class="response-box">
+        <p><strong style="color:var(--amber)">What happens after you submit?</strong><br/>Surya reviews your message personally, usually within a few hours. If it's a good fit, you'll get a reply with next steps — typically a free 15-minute discovery call to scope out exactly what you need.</p>
+      </div>
+    </div>
+  </div>
+
+  <div style="height:80px"></div>
+</div>
+
+<!-- ═══════════════════════════════════════════════════
+     PAGE 6 — SALES HUB
+═══════════════════════════════════════════════════ -->
+<div class="page" id="page-saleshub">
+
+  <div class="hub-tabs">
+    <button class="hub-tab hactive" data-hid="overview" onclick="goHub('overview',this)"><span class="hub-tab-dot"></span>Overview</button>
+    <button class="hub-tab" data-hid="pricing"  onclick="goHub('pricing',this)"><span class="hub-tab-dot"></span>Pricing & Commission</button>
+    <button class="hub-tab" data-hid="calls"    onclick="goHub('calls',this)"><span class="hub-tab-dot"></span>Cold Call Scripts</button>
+    <button class="hub-tab" data-hid="emails"   onclick="goHub('emails',this)"><span class="hub-tab-dot"></span>Email Templates</button>
+    <button class="hub-tab" data-hid="dms"      onclick="goHub('dms',this)"><span class="hub-tab-dot"></span>DM Templates</button>
+    <button class="hub-tab" data-hid="process"  onclick="goHub('process',this)"><span class="hub-tab-dot"></span>Outreach Process</button>
+    <button class="hub-tab" data-hid="rules"    onclick="goHub('rules',this)"><span class="hub-tab-dot"></span>Rules & Standards</button>
+    <button class="hub-tab" data-hid="apply"    onclick="goHub('apply',this)"><span class="hub-tab-dot"></span>Apply to Join</button>
+  </div>
+
+  <div class="hub-main">
+
+    <!-- OVERVIEW -->
+    <div class="hub-section hactive" id="h-overview">
+      <div class="h-title">Welcome to <span>SuryaWebStudio</span></div>
+      <div class="h-desc">You're here to contact leads and book calls. Surya provides all the leads — your only job is to reach out, handle objections, and get a call booked. Read every section before you start.</div>
+      <div class="h-grid3">
+        <div class="h-card"><div class="h-card-label">Your Role</div><div class="h-card-value">Outreach Rep</div><div class="h-card-sub">Cold calls · Emails · DMs · Follow-ups</div></div>
+        <div class="h-card"><div class="h-card-label">Pay Structure</div><div class="h-card-value">Commission Only</div><div class="h-card-sub">You earn when Surya gets paid. No base.</div></div>
+        <div class="h-card"><div class="h-card-label">What We Sell</div><div class="h-card-value">4 Services</div><div class="h-card-sub">Web Dev · Web Design · Lead Gen · SMM</div></div>
+      </div>
+      <div class="h-highlight"><strong>Your job is NOT to close.</strong> Surya provides you leads — businesses already identified as needing a website or social media help. Your job is to contact them, start the conversation, and book a 15-minute discovery call with Surya. No selling. No pricing. Just book the call.</div>
+      <div class="h-h3">How It Works</div>
+      <ul class="h-list">
+        <li><span class="dot g"></span>Surya sends you a list of leads — business name, contact, and issue (no website, bad site, no SMM)</li>
+        <li><span class="dot g"></span>You reach out by phone, email, or DM using the templates in this hub</li>
+        <li><span class="dot g"></span>When someone agrees to a call, you send them Surya's calendar link and notify Surya immediately on WhatsApp</li>
+        <li><span class="dot g"></span>Surya handles the call, the proposal, and the close</li>
+        <li><span class="dot g"></span>When the client pays, you get your commission — usually within 3 days of payment</li>
+      </ul>
+    </div>
+
+    <!-- PRICING -->
+    <div class="hub-section" id="h-pricing">
+      <div class="h-title">Pricing & <span>Commission</span></div>
+      <div class="h-desc">These are the services you're selling and what you earn per closed deal. Never quote prices to leads — always say "it depends on the project, we'll go over it on the call."</div>
+      <div class="h-highlight">Commission is paid <strong>after the client pays Surya</strong>, not when the call is booked. Payment is usually within 3 business days of Surya receiving the client's payment.</div>
+      <div class="h-table-wrap">
+        <table>
+          <thead><tr><th>Service</th><th>Client Price Range</th><th>Your Commission</th><th>Notes</th></tr></thead>
+          <tbody>
+            <tr><td><strong>Web Development</strong></td><td><span class="price">$800–$3,000</span></td><td><span class="commission">10–15%</span></td><td style="font-size:13px;color:var(--muted)">One-time. Larger sites = higher end.</td></tr>
+            <tr><td><strong>Web Design (UI/UX)</strong></td><td><span class="price">$500–$1,500</span></td><td><span class="commission">10%</span></td><td style="font-size:13px;color:var(--muted)">Standalone or bundled with dev.</td></tr>
+            <tr><td><strong>Lead Generation</strong></td><td><span class="price">$300–$600/mo</span></td><td><span class="commission">10%/mo</span></td><td style="font-size:13px;color:var(--muted)">Recurring — you earn each month client stays.</td></tr>
+            <tr><td><strong>Social Media Marketing</strong></td><td><span class="price">$400–$800/mo</span></td><td><span class="commission">10%/mo</span></td><td style="font-size:13px;color:var(--muted)">Recurring — you earn each month client stays.</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <div class="h-highlight"><strong>Recurring commission example:</strong> If you book a client on a $500/month SMM retainer, you earn $50/month as long as that client stays. If they stay 6 months, that's $300 total from one booking.</div>
+    </div>
+
+    <!-- CALLS -->
+    <div class="hub-section" id="h-calls">
+      <div class="h-title">Cold Call <span>Scripts</span></div>
+      <div class="h-desc">These are conversation frameworks — not word-for-word scripts to robotically recite. Learn the structure, then say it in your own voice.</div>
+      <div class="h-highlight">Goal of every call: <strong>book a 15-minute call with Surya.</strong> Not to sell anything. Not to explain every service. Just get them to agree to talk to Surya.</div>
+
+      <div class="h-acc">
+        <div class="h-acc-head" onclick="toggleHub(this)"><div class="h-acc-title"><span class="step-num">1</span>Opening — Intro</div><span class="chevron">▾</span></div>
+        <div class="h-acc-body">
+          <div class="speaker">You say:</div>
+          <div class="line">"Hi, is this [Business Name]? — Great. My name is [Your Name], I'm calling from SuryaWebStudio. We work with local businesses to help them get more customers online. I'm not trying to sell you anything on this call — I just had a quick question. Do you have 60 seconds?"</div>
+          <div class="hn">⚡ If they say "what is this about" — tell them exactly that. Don't be vague, it kills trust.</div>
+        </div>
+      </div>
+      <div class="h-acc">
+        <div class="h-acc-head" onclick="toggleHub(this)"><div class="h-acc-title"><span class="step-num">2</span>Opening — Web Pitch</div><span class="chevron">▾</span></div>
+        <div class="h-acc-body">
+          <div class="speaker">You say:</div>
+          <div class="line">"Hi, this is [Your Name] from SuryaWebStudio. I came across [Business Name] on Google Maps and noticed [you don't have a website / your website looks like it hasn't been updated in a while]. Quick question — is that something on your radar at all?"</div>
+          <div class="speaker">After they respond:</div>
+          <div class="line">"Yeah, so a lot of businesses in [their area/niche] are losing customers because their site looks outdated or doesn't work on mobile. We redesign and rebuild those — do you have 15 minutes sometime this week to take a look together?"</div>
+          <div class="hn">⚡ Don't say "your site is bad." Say it looks like it hasn't been updated. Less offensive, same point.</div>
+        </div>
+      </div>
+      <div class="h-acc">
+        <div class="h-acc-head" onclick="toggleHub(this)"><div class="h-acc-title"><span class="step-num">3</span>Opening — SMM Pitch</div><span class="chevron">▾</span></div>
+        <div class="h-acc-body">
+          <div class="speaker">You say:</div>
+          <div class="line">"Hi, this is [Your Name] from SuryaWebStudio. I came across [Business Name] on Instagram — looks like you haven't posted in a while. Are you still active on social?"</div>
+          <div class="speaker">After they respond:</div>
+          <div class="line">"Got it. So we manage social media for local businesses — we handle all the content, posting, everything — so you don't have to think about it. It's helped a few businesses in [niche] get more consistent enquiries. Would you be open to a quick 15-minute call to see if it fits?"</div>
+        </div>
+      </div>
+      <div class="h-acc">
+        <div class="h-acc-head" onclick="toggleHub(this)"><div class="h-acc-title"><span class="step-num">4</span>Handling Objections</div><span class="chevron">▾</span></div>
+        <div class="h-acc-body">
+          <div class="speaker">Objection: "I'm not interested."</div>
+          <div class="line obj">Too quick — they haven't heard anything yet.</div>
+          <div class="line handle">"No worries at all — I'm not trying to sell you anything right now. I just wanted to know if getting more customers online is even something on your radar. If not, totally fine."</div>
+          <div class="speaker">Objection: "How much does it cost?"</div>
+          <div class="line obj">Don't give a number. Push to the call.</div>
+          <div class="line handle">"It depends on what you actually need — that's why I want to set up the short call. But for small businesses, it's usually pretty affordable. The call itself is free, no commitment."</div>
+          <div class="speaker">Objection: "I already have someone handling this."</div>
+          <div class="line handle">"That's great — if it's working well, no reason to change anything. I just figured I'd reach out since [reason you spotted an issue]. If you're happy, no worries."</div>
+          <div class="speaker">Objection: "Send me an email."</div>
+          <div class="line handle">"For sure, I'll send something over. Just so I send the right info — what's the main thing you'd want to improve right now: getting more website traffic, or more enquiries from social media?"</div>
+          <div class="hn">⚡ "Send me an email" usually means soft no. Get info first, then send a tailored email.</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- EMAILS -->
+    <div class="hub-section" id="h-emails">
+      <div class="h-title">Email <span>Templates</span></div>
+      <div class="h-desc">Short, direct, personalised. Always change the <span style="color:#c084fc;font-family:'JetBrains Mono',monospace;font-size:12px">[bracketed parts]</span> to fit the actual business. Never mass copy-paste.</div>
+
+      <div class="email-card">
+        <div class="email-meta">Subject: <b>Quick question about [Business Name]'s website</b>&nbsp;·&nbsp;Use for: No website / outdated site</div>
+        <div class="email-body">Hi <span class="ph">[First Name / Business Owner]</span>,
+
+I came across <span class="ph">[Business Name]</span> on Google Maps while looking at <span class="ph">[niche]</span> businesses in <span class="ph">[city/area]</span>.
+
+Noticed you <span class="ph">[don't have a website / haven't updated your site in a while]</span> — just wanted to reach out because we work with businesses exactly like yours to get a clean, professional site up that actually brings in enquiries.
+
+Not a sales pitch — just a quick 15-minute call to see if it's even relevant for you.
+
+Would that be worth your time this week?
+
+— <span class="ph">[Your Name]</span>
+SuryaWebStudio · <span class="ph">[Your Phone / WhatsApp]</span></div>
+      </div>
+
+      <div class="email-card">
+        <div class="email-meta">Subject: <b>Helping [Business Name] get more from social media</b>&nbsp;·&nbsp;Use for: Weak / inactive social presence</div>
+        <div class="email-body">Hi <span class="ph">[First Name]</span>,
+
+Found <span class="ph">[Business Name]</span> on Instagram — great business, but posting looks a bit inconsistent lately.
+
+We handle social media for local <span class="ph">[niche]</span> businesses — content, graphics, captions, everything — so owners don't have to worry about it. A few clients have seen a solid uptick in enquiries just from showing up consistently online.
+
+If it's something you've been meaning to sort out, I'd love to show you what we'd do for your account specifically — takes 15 minutes on a call.
+
+Worth a chat?
+
+— <span class="ph">[Your Name]</span>
+SuryaWebStudio</div>
+      </div>
+
+      <div class="email-card">
+        <div class="email-meta">Subject: <b>Just following up — SuryaWebStudio</b>&nbsp;·&nbsp;Use for: Follow-up after 3–4 days no reply</div>
+        <div class="email-body">Hi <span class="ph">[First Name]</span>,
+
+Just circling back on my last email — I know things get busy.
+
+If now isn't a good time, no worries at all. But if you've been thinking about <span class="ph">[improving your website / getting more consistent on social]</span>, I'm happy to jump on a quick call whenever works for you.
+
+Just reply here or drop me a message on <span class="ph">[WhatsApp/phone]</span>.
+
+— <span class="ph">[Your Name]</span></div>
+      </div>
+    </div>
+
+    <!-- DMS -->
+    <div class="hub-section" id="h-dms">
+      <div class="h-title">DM <span>Templates</span></div>
+      <div class="h-desc">For Instagram, Facebook, or Google Business messages. Even shorter than emails. One or two sentences max for the opener.</div>
+
+      <div class="h-acc">
+        <div class="h-acc-head" onclick="toggleHub(this)"><div class="h-acc-title"><span class="step-num">1</span>Instagram DM — No Website</div><span class="chevron">▾</span></div>
+        <div class="h-acc-body">
+          <div class="line">"Hey <span class="ph-c">[Name]</span> — noticed <span class="ph-c">[Business Name]</span> doesn't have a website yet. We build sites for local businesses that help customers find and contact you easier. Worth a quick chat?"</div>
+          <div class="hn">⚡ Keep it under 3 lines. No "I hope this message finds you well." Just get to the point.</div>
+        </div>
+      </div>
+      <div class="h-acc">
+        <div class="h-acc-head" onclick="toggleHub(this)"><div class="h-acc-title"><span class="step-num">2</span>Instagram DM — Inactive Account</div><span class="chevron">▾</span></div>
+        <div class="h-acc-body">
+          <div class="line">"Hey <span class="ph-c">[Name]</span>, love what <span class="ph-c">[Business Name]</span> does — noticed posting has slowed down a bit. We manage social for local businesses so they stay consistent without the hassle. Would you be open to a quick call to see what we'd do for your page?"</div>
+        </div>
+      </div>
+      <div class="h-acc">
+        <div class="h-acc-head" onclick="toggleHub(this)"><div class="h-acc-title"><span class="step-num">3</span>DM Follow-Up — No Reply</div><span class="chevron">▾</span></div>
+        <div class="h-acc-body">
+          <div class="line">"Just bumping this up in case it got buried — totally fine if it's not the right time. We're here if you ever want to sort out <span class="ph-c">[website / social media]</span>. 👍"</div>
+          <div class="hn">⚡ Send this once only. After two DMs with no reply, move on. Don't spam.</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- PROCESS -->
+    <div class="hub-section" id="h-process">
+      <div class="h-title">Outreach <span>Process</span></div>
+      <div class="h-desc">Follow this exact sequence every day. Consistency beats intensity.</div>
+      <div class="h-h3">Daily Workflow</div>
+      <div class="tracker-box">
+        <div class="tracker-row"><div class="t-num">01</div><div><strong>Get Your Lead List from Surya</strong><br/><span style="color:var(--muted);font-size:13px">Surya sends a batch of leads — each has business name, contact info, and the specific issue. Read through before reaching out.</span></div></div>
+        <div class="tracker-row"><div class="t-num">02</div><div><strong>Understand the Lead Before Contacting</strong><br/><span style="color:var(--muted);font-size:13px">Take 60 seconds to look at the business. What do they do? Where are they? This is what lets you personalise and not sound like a bot.</span></div></div>
+        <div class="tracker-row"><div class="t-num">03</div><div><strong>Call First, Email After</strong><br/><span style="color:var(--muted);font-size:13px">Cold call is the highest conversion method. If no answer or they say "send an email," send the email within 1 hour.</span></div></div>
+        <div class="tracker-row"><div class="t-num">04</div><div><strong>Log Every Attempt</strong><br/><span style="color:var(--muted);font-size:13px">Record lead name, date, method (call/email/DM), and outcome — same day, every time. No log = no commission.</span></div></div>
+        <div class="tracker-row"><div class="t-num">05</div><div><strong>Follow Up Once</strong><br/><span style="color:var(--muted);font-size:13px">No email reply in 3–4 days? Send follow-up once. No DM reply in 2–3 days? One follow-up. Then mark "no response" and move on.</span></div></div>
+        <div class="tracker-row"><div class="t-num">06</div><div><strong>Book the Call — Not the Sale</strong><br/><span style="color:var(--muted);font-size:13px">The moment someone agrees, send Surya's calendar link, lock in a time, log it as "booked," and notify Surya on WhatsApp immediately.</span></div></div>
+      </div>
+      <div class="h-h3">Weekly Targets</div>
+      <div class="h-grid3">
+        <div class="h-card"><div class="h-card-label">Leads Contacted</div><div class="h-card-value">All of them</div><div class="h-card-sub">Every lead Surya sends must be contacted. No cherry-picking.</div></div>
+        <div class="h-card"><div class="h-card-label">Positive Replies</div><div class="h-card-value">10–20%</div><div class="h-card-sub">Expected reply rate on well-personalised outreach</div></div>
+        <div class="h-card"><div class="h-card-label">Calls Booked</div><div class="h-card-value">3–5 / week</div><div class="h-card-sub">Minimum expectation to stay on the team</div></div>
+      </div>
+    </div>
+
+    <!-- RULES -->
+    <div class="hub-section" id="h-rules">
+      <div class="h-title">Rules & <span>Standards</span></div>
+      <div class="h-desc">Non-negotiable. Breaking these will affect your position.</div>
+      <div class="h-h3">✅ Always Do This</div>
+      <ul class="h-list">
+        <li><span class="dot g"></span>Personalise every outreach — use the business name and reference the specific issue Surya flagged</li>
+        <li><span class="dot g"></span>Log every contact attempt and outcome in the tracking sheet, same day</li>
+        <li><span class="dot g"></span>Contact every lead Surya sends — no skipping ones that "look hard"</li>
+        <li><span class="dot g"></span>Be honest about what we do — don't overpromise or make up results</li>
+        <li><span class="dot g"></span>Sound human on calls — read the script but don't recite it robotically</li>
+        <li><span class="dot g"></span>Notify Surya on WhatsApp the same day a call is booked</li>
+      </ul>
+      <div class="h-hr"></div>
+      <div class="h-h3">🚫 Never Do This</div>
+      <ul class="h-list">
+        <li><span class="dot r"></span>Never quote a final price — say "depends on the project, we'll go over it on the call"</li>
+        <li><span class="dot r"></span>Never send copy-paste mass emails with zero personalisation</li>
+        <li><span class="dot r"></span>Never DM the same person more than twice</li>
+        <li><span class="dot r"></span>Never make guarantees ("we'll get you 10 clients") — only promise a conversation</li>
+        <li><span class="dot r"></span>Never represent yourself as the owner or founder</li>
+        <li><span class="dot r"></span>Never skip logging leads — untracked leads don't count toward commission</li>
+      </ul>
+      <div class="h-hr"></div>
+      <div class="h-highlight"><strong>Questions?</strong> Reach Surya on WhatsApp: <strong>+91 8875685047</strong> or email <strong>suryawebstudio@gmail.com</strong>. Don't guess on anything — just ask.</div>
+    </div>
+
+    <!-- APPLY -->
+    <div class="hub-section" id="h-apply">
+      <div class="h-title">Apply to <span>Join</span></div>
+      <div class="h-desc">Fill this out and Surya will get back to you within 24 hours. Be honest — there's no wrong answer, we just want to know who we're working with.</div>
+      <div class="apply-wrap">
+        <form id="applyForm" action="https://formspree.io/f/xrerevrd" method="POST">
+          <div class="field"><label>Full Name</label><input type="text" name="name" placeholder="Your full name" required/></div>
+          <div class="field"><label>Email Address</label><input type="email" name="email" placeholder="you@example.com" required/></div>
+          <div class="field"><label>Mobile Number</label><input type="tel" name="mobile" placeholder="+1 234 567 8900" required/></div>
+          <div class="field"><label>Country / Timezone</label><input type="text" name="location" placeholder="e.g. USA — EST" required/></div>
+          <div class="field">
+            <label>Have you done cold calling or email outreach before?</label>
+            <select name="experience" required>
+              <option value="" disabled selected>Select one</option>
+              <option>Yes, extensively</option>
+              <option>Yes, a little</option>
+              <option>No, but I'm confident I can</option>
+              <option>No experience at all</option>
+            </select>
+          </div>
+          <div class="field"><label>Why do you want this role? (Be honest, not impressive)</label><textarea name="why" placeholder="Keep it short and real..." required></textarea></div>
+          <div class="field">
+            <label>How many hours per day can you dedicate to this?</label>
+            <select name="hours" required>
+              <option value="" disabled selected>Select one</option>
+              <option>1–2 hrs</option>
+              <option>3–4 hrs</option>
+              <option>5–6 hrs</option>
+              <option>Full time (6+ hrs)</option>
+            </select>
+          </div>
+          <button class="submit-btn" type="submit">Submit Application →</button>
+          <div class="ok-msg" id="applyOk">✅ Application sent. Surya will get back to you within 24 hours.</div>
+          <div class="err-msg" id="applyErr">❌ Something went wrong. Email directly: suryawebstudio@gmail.com</div>
+        </form>
+      </div>
+    </div>
+
+  </div><!-- /hub-main -->
+</div>
+
+<!-- ─────────── FOOTER ─────────── -->
+<footer>
+  <div class="footer-inner">
+    <div>
+      <div class="footer-logo">Surya<span>WebStudio</span></div>
+      <div style="font-size:12px;color:var(--muted);margin-top:6px">Web design & digital growth · India → US, AU, EU</div>
+    </div>
+    <div class="footer-links">
+      <span class="footer-link" onclick="showPage('home')">Home</span>
+      <span class="footer-link" onclick="showPage('services')">Services</span>
+      <span class="footer-link" onclick="showPage('portfolio')">Portfolio</span>
+      <span class="footer-link" onclick="showPage('about')">About</span>
+      <span class="footer-link" onclick="showPage('contact')">Contact</span>
+    </div>
+    <div class="footer-copy">© 2026 SuryaWebStudio</div>
+  </div>
+</footer>
+
+<script>
+/* ── PAGE NAVIGATION ── */
+const pageMap = {
+  home:'page-home', services:'page-services', portfolio:'page-portfolio',
+  about:'page-about', contact:'page-contact', saleshub:'page-saleshub'
+};
+const navMap = {
+  home:0, services:1, portfolio:2, about:3, contact:4, saleshub:5
+};
+
+function showPage(id){
+  Object.values(pageMap).forEach(p=>{
+    const el=document.getElementById(p);
+    if(el){el.classList.remove('active')}
+  });
+
+  const target=document.getElementById(pageMap[id]);
+  if(!target)return;
+  target.classList.add('active');
+
+  // The selected page was previously display:none, so reveal its animated
+  // elements explicitly after display:block has been applied. This prevents
+  // Portfolio, About, and Contact from remaining at opacity:0.
+  setTimeout(()=>{
+    target.querySelectorAll('.reveal, .reveal-stagger').forEach(el=>{
+      el.classList.add('visible');
+    });
+  },50);
+
+  // update nav
+  document.querySelectorAll('.nav-link').forEach((l,i)=>{
+    l.classList.remove('active');
+    if(i===navMap[id])l.classList.add('active');
+  });
+  document.querySelectorAll('.mobile-link').forEach((l,i)=>{
+    l.classList.remove('active');
+    if(i===navMap[id])l.classList.add('active');
+  });
+
+  window.scrollTo({top:0,behavior:'smooth'});
+}
+
+/* ── MOBILE MENU ── */
+function toggleMobile(){
+  document.getElementById('mobileMenu').classList.toggle('open');
+}
+function closeMobile(){
+  document.getElementById('mobileMenu').classList.remove('open');
+}
+
+/* ── HUB TABS ── */
+function goHub(id,btn){
+  document.querySelectorAll('.hub-tab').forEach(t=>t.classList.remove('hactive'));
+  document.querySelectorAll('.hub-section').forEach(s=>s.classList.remove('hactive'));
+  document.getElementById('h-'+id).classList.add('hactive');
+  btn.classList.add('hactive');
+}
+
+/* ── HUB ACCORDIONS ── */
+function toggleHub(head){
+  const body=head.nextElementSibling;
+  const ch=head.querySelector('.chevron');
+  body.classList.toggle('open');
+  ch.classList.toggle('open');
+}
+
+/* ── SERVICES FAQ ── */
+function toggleFaq(head){
+  const body=head.nextElementSibling;
+  const ch=head.querySelector('.faq-chevron');
+  body.classList.toggle('open');
+  ch.classList.toggle('open');
+}
+
+/* ── CONTACT FORM ── */
+document.getElementById('contactForm').addEventListener('submit',async function(e){
+  e.preventDefault();
+  const btn=this.querySelector('.c-submit');
+  btn.textContent='Sending...';btn.disabled=true;
+  try{
+    const res=await fetch(this.action,{method:'POST',body:new FormData(this),headers:{'Accept':'application/json'}});
+    if(res.ok){
+      this.reset();
+      document.getElementById('cOk').style.display='block';
+      document.getElementById('cErr').style.display='none';
+      btn.textContent='Sent ✓';
+    }else{throw new Error()}
+  }catch{
+    document.getElementById('cErr').style.display='block';
+    btn.textContent='Send Message →';btn.disabled=false;
+  }
+});
+
+/* ── APPLY FORM ── */
+document.getElementById('applyForm').addEventListener('submit',async function(e){
+  e.preventDefault();
+  const btn=this.querySelector('.submit-btn');
+  btn.textContent='Sending...';btn.disabled=true;
+  try{
+    const res=await fetch(this.action,{method:'POST',body:new FormData(this),headers:{'Accept':'application/json'}});
+    if(res.ok){
+      this.reset();
+      document.getElementById('applyOk').style.display='block';
+      document.getElementById('applyErr').style.display='none';
+      btn.textContent='Submitted ✓';
+    }else{throw new Error()}
+  }catch{
+    document.getElementById('applyErr').style.display='block';
+    btn.textContent='Submit Application →';btn.disabled=false;
+  }
+});
+/* ── SCROLL REVEAL ── */
+function initReveal(){
+  const io = new IntersectionObserver((entries)=>{
+    entries.forEach(e=>{
+      if(e.isIntersecting){
+        e.target.classList.add('visible');
+        io.unobserve(e.target);
+      }
+    });
+  },{threshold:0.12});
+
+  document.querySelectorAll('.reveal, .reveal-stagger').forEach(el=>{
+    // only observe if not already visible
+    if(!el.classList.contains('visible')) io.observe(el);
+  });
+}
+
+// Run on load
+initReveal();
+
+// Page switches reveal their newly displayed content inside showPage().
+
+  </script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "LocalBusiness",
+  "name": "SuryaWebStudio",
+  "url": "https://suryawebstudio.in",
+  "email": "slowsharpness@gmail.com",
+  "description": "Web design, social media marketing, lead generation, and WhatsApp automation services helping Indian businesses and academies grow online.",
+  "founder": {
+    "@type": "Person",
+    "name": "Surya"
+  },
+  "areaServed": "India",
+  "serviceType": [ "Web Development",
+  "Web Design / UI/UX",
+  "Lead Generation",
+  "Social Media Marketing",
+  "WhatsApp Automation"]
+}
+  
+</script>
+</body>
+</html>
