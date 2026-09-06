@@ -1,6 +1,7 @@
 import { siteBody } from "./body";
 import SiteClient from "./site-client";
 
+
 const businessSchema = {
   "@context": "https://schema.org",
   "@type": "ProfessionalService",
